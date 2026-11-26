@@ -2,8 +2,29 @@ DSA stands for Data Structures and Algorithms.
 Data structures manage how data is stored and accessed. Algorithms focus on processing this data.
 Examples of data structures are Array, Linked List, Tree and Heap, etc,.
 Examples of algorithms are Binary Search, Quick Sort and Merge Sort, etc,.
-
+_______________________________________________________________________________________________________________________________
 
 Fundamentals
 Programming : Input and Output, Conditional Statements, For loop, While loop, Function, Classes and Objects.
 Complexity Analysis : Order of Growth, Asymptotic Analysis, Big-O, Theta, Big – Ω, Time Complexity, Space Complexity.
+_______________________________________________________________________________________________________________________________
+Algorithm Efficiency Evaluation
+In algorithm design, the following two levels are maintained.
+
+- Finding the solution method: The algorithm needs to reliably find the correct solution within the specified input range.
+- Seeking the optimal solution: There may be multiple solutions to the same problem, and we want to find the most efficient algorithm possible.
+
+Algorithm efficiency includes the following two dimensions.
+- Time efficiency: the length of the algorithm's execution time.
+- Space efficiency: The amount of memory space the algorithm occupies.
+_______________________________________________________________________________________________________________________________
+Complexity analysis.
+    Since practical testing has significant limitations, we can consider evaluating algorithm efficiency through only some calculations. This
+estimation method is called complexity analysis.
+
+Complexity analysis can reflect the relationship between the time and space resources required for algorithm operation and the scale of input data. It describes the growing trend of time and space required for algorithm execution as the scale of input data increases.
+
+Complexity analysis overcomes the drawbacks of practical testing methods
+* It does not require actual code execution, making it more environmentally green and energy-efficient.
+* It is independent of the test environment, and the analysis results apply to all running platforms.
+* It can reflect algorithm efficiency under different data volumes, especially performance under large data volumes.
