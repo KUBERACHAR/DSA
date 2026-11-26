@@ -28,3 +28,32 @@ Complexity analysis overcomes the drawbacks of practical testing methods
 * It does not require actual code execution, making it more environmentally green and energy-efficient.
 * It is independent of the test environment, and the analysis results apply to all running platforms.
 * It can reflect algorithm efficiency under different data volumes, especially performance under large data volumes.
+_______________________________________________________________________________________________________________________________
+Time Complexity
+    Time complexity is a way to measure how the number of basic operations an algorithm performs grows as the input size $n$ increases.Rather
+than measuring raw runtime in seconds or milliseconds—which changes with CPU speed, background load, and language—time complexity describes the scaling trend (usually expressed in Big O notation, such as O(1), O(\log n), O(n), or O(n^2)).
+
+Is the Time Complexity Same as Time of Execution?
+    The Time Complexity is not equal to the actual time required to execute a particular code, but the number of times a statement executes.
+
+What is meant by the Time Complexity of an Algorithm?
+*   Instead of measuring actual time required in executing each statement in the code, Time Complexity considers how many times each statement executes. 
+*   We measure rate of growth over time with respect to the inputs taken during the program execution.
+
+Example 1:
+print("Hello World")
+* In the above code “Hello World” is printed only once on the screen. 
+So, the time complexity is constant: O(1) i.e. every time a constant amount of time is required to execute code, no matter which operating system or which machine configurations you are using.
+
+Example 2:
+n = 8
+for i in range(1, n + 1):
+    print("Hello World !!!")
+* In the above code “Hello World !!!” is printed only n times on the screen, as the value of n can change. 
+So, the time complexity is linear: O(n) i.e. every time, a linear amount of time is required to execute code.
+
+Comparision of Time Complexity
+Fig : images\time-complexity-graph.jpg
+
+O(1) < O(logn) <O(n) <O(nlogn) <O(n2)<O(22) <O(n!)
+_______________________________________________________________________________________________________________________________
