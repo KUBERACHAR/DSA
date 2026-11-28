@@ -8,6 +8,7 @@ Fundamentals
 Programming : Input and Output, Conditional Statements, For loop, While loop, Function, Classes and Objects.
 Complexity Analysis : Order of Growth, Asymptotic Analysis, Big-O, Theta, Big – Ω, Time Complexity, Space Complexity.
 _______________________________________________________________________________________________________________________________
+
 Algorithm Efficiency Evaluation
 In algorithm design, the following two levels are maintained.
 
@@ -18,6 +19,7 @@ Algorithm efficiency includes the following two dimensions.
 - Time efficiency: the length of the algorithm's execution time.
 - Space efficiency: The amount of memory space the algorithm occupies.
 _______________________________________________________________________________________________________________________________
+
 Complexity analysis.
     Since practical testing has significant limitations, we can consider evaluating algorithm efficiency through only some calculations. This
 estimation method is called complexity analysis.
@@ -29,6 +31,7 @@ Complexity analysis overcomes the drawbacks of practical testing methods
 * It is independent of the test environment, and the analysis results apply to all running platforms.
 * It can reflect algorithm efficiency under different data volumes, especially performance under large data volumes.
 _______________________________________________________________________________________________________________________________
+
 Time Complexity
     Time complexity is a way to measure how the number of basic operations an algorithm performs grows as the input size $n$ increases.Rather
 than measuring raw runtime in seconds or milliseconds—which changes with CPU speed, background load, and language—time complexity describes the scaling trend (usually expressed in Big O notation, such as O(1), O(\log n), O(n), or O(n^2)).
@@ -56,4 +59,18 @@ Comparision of Time Complexity
 Fig : images\time-complexity-graph.jpg
 
 O(1) < O(logn) <O(n) <O(nlogn) <O(n2)<O(22) <O(n!)
+_______________________________________________________________________________________________________________________________
+
+Space Complexity
+    Space complexity measures the trend of an algorithm's memory usage as the amount of data increases.
+
+    The space Complexity of an algorithm is the total space taken by the algorithm with respect to the input size. Space complexity includes both Auxiliary space and space used by input.
+    Auxiliary Space is the extra space or temporary space used by an algorithm.
+
+Algorithm-Related Space
+The memory space used during algorithm execution mainly includes the following types.
+
+* Input space: used to store input data for algorithms.
+* Staging space: Used to store data such as variables, objects, and function contexts during algorithm execution.
+* Output space: used to store the output data of the algorithm.
 _______________________________________________________________________________________________________________________________
