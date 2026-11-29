@@ -1,0 +1,86 @@
+Arrays
+    An array is a collection of items of the same variable type that are stored at contiguous memory locations
+
+Basic terminologies of Array
+* Array Element: Elements are items stored in an array.
+* Array Index: Elements are accessed by their indexes. Indexes in most of the programming languages start from 0. 
+
+Declaration of Array
+
+C++
+// This array will store integer type element
+int arr[5];      
+
+// This array will store char type element
+char arr[10];   
+
+// This array will store float type element
+float arr[20]; 
+__________________________________________________________
+Python
+arr = []
+__________________________________________________________
+Initialization of Array
+
+C++
+int arr[] = { 1, 2, 3, 4, 5 };
+char arr[5] = { 'a', 'b', 'c', 'd', 'e' };
+float arr[10] = { 1.4, 2.0, 24, 5.0, 0.0 };
+__________________________________________________________
+Python
+arr = [1, 2, 3, 4, 5]
+arr = ['a', 'b', 'c', 'd', 'e']
+arr = [1.4, 2.0, 24.0, 5.0, 0.0]
+__________________________________________________________
+
+Types of Arrays
+
+On the basis of Size:
+
+1. Fixed Sized Arrays:
+    arr = [0] * 5
+    for i in range(5):
+        arr[i] = i + 1  
+    print(arr)
+
+2. Dynamic Sized Arrays:
+
+arr = []
+arr.append(10)
+arr.append(20)
+arr.append(30)
+print("Array elements are:", arr)
+arr.pop()
+print(arr)
+__________________________________________________________
+On the basis of Dimensions
+
+1. One-dimensional Array :
+
+    arr = [28, 31, 29, 33, 30]
+    print("First day:", arr[0])
+
+2. 2-dimensional Array :
+
+grid = [
+    [10, 20, 30, 40],  # Row 0
+    [50, 60, 70, 80],  # Row 1
+    [90, 100, 110, 120] # Row 2
+]
+print(grid[1][2])
+
+3. Three-dimensional array:
+A 3-D array is like a stack of 2-D arrays, forming rows, columns, and layers.
+
+    cube = [
+        [  # Layer 0
+            [1, 2, 3],
+            [4, 5, 6]
+        ],
+        [  # Layer 1
+            [7, 8, 9],
+            [10, 11, 12]
+        ]
+    ]
+    print(cube[1][0][2])   # Output: 9
+__________________________________________________________
